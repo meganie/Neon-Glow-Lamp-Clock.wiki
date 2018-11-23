@@ -2,12 +2,12 @@ I used 228 Osram LG234TR Neon Glow Lamps for this project. They have a built-in 
 ![](https://s15.directupload.net/images/181123/wlslmphw.jpg)
 
 I bought: 
-Raspberry Pi 3B+
-[ModMyPi MCP23017 - 32 Channel I/O Expansion HAT](https://www.modmypi.com/raspberry-pi/iousbanalogue-expansion-1028/gpio-expansion-boards-1029/modmypi-mcp23017-hat-32-channel-io-expansion-hat) to have enough outputs to control 29 relays
-4 [8-Channel 5V Solid State Relay Boards](https://www.amazon.de/dp/B01E6KUCDY/ref=cm_sw_em_r_mt_dp_U_KGi-Bb9P9M5TK)
-[MEANWELL RS-35-5 5V/7A Power Supply](https://www.meanwell.com/webapp/product/search.aspx?prod=RS-35) to power the Raspberry Pi, the hat and the 4 relay boards (A 5A supply would be more than enough)
-228 E10 bulb sockets
-and a bunch of screws and washers
+1. Raspberry Pi 3B+
+2. [ModMyPi MCP23017 - 32 Channel I/O Expansion HAT](https://www.modmypi.com/raspberry-pi/iousbanalogue-expansion-1028/gpio-expansion-boards-1029/modmypi-mcp23017-hat-32-channel-io-expansion-hat) to have enough outputs to control 29 relays
+3. 4 [8-Channel 5V Solid State Relay Boards](https://www.amazon.de/dp/B01E6KUCDY/ref=cm_sw_em_r_mt_dp_U_KGi-Bb9P9M5TK)
+4. [MEANWELL RS-35-5 5V/7A Power Supply](https://www.meanwell.com/webapp/product/search.aspx?prod=RS-35) to power the Raspberry Pi, the hat and the 4 relay boards (A 5A supply would be more than enough)
+5. 228 E10 bulb sockets
+6. a bunch of screws and washers
 
 ![](https://s15.directupload.net/images/181123/au2bbqou.jpg)
 ![](https://s15.directupload.net/images/181123/tzp9nmdv.jpg)
