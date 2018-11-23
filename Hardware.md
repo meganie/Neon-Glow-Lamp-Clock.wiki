@@ -1,4 +1,4 @@
-I used 228 Osram LG234TR Neon Glow Lamps for this project. They have a built-in resistor and you can connect them directly to the mains.
+I used 228 Osram LG234TR Neon Glow Lamps for this project. They have a built-in resistor and you can connect them directly to the mains. Power consumption is around 0,7 mA per bulb.
 ![](https://s15.directupload.net/images/181123/wlslmphw.jpg)
 
 I bought: 
@@ -9,6 +9,8 @@ I bought:
 5. 228 E10 bulb sockets
 6. USB and HDMI expansion cables
 7. a bunch of screws and washers
+
+Solid state relay boards are more expensive than regular relay boards but I wanted silent operation and no relay clicks once per minute.
 
 ![](https://s15.directupload.net/images/181123/au2bbqou.jpg)
 ![](https://s15.directupload.net/images/181123/tzp9nmdv.jpg)
